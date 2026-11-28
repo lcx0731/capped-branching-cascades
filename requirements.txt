@@ -1,0 +1,4 @@
+# The core and CLI use only the Python standard library.
+matplotlib==3.11.2
+numpy==2.2.6
+pytest==8.4.2
